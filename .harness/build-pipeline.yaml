@@ -1,0 +1,20 @@
+pipeline:
+  name: devops-agent-ci-pipeline
+  identifier: devops_agent_ci_pipeline
+  projectIdentifier: CSDemo
+  orgIdentifier: WiproPOC
+  tags: {}
+
+  template:
+    templateRef: skillbuildpipeline
+    versionLabel: v1
+
+    templateInputs:
+      properties:
+        ci:
+          codebase:
+            repoName: devops-agent
+            build:
+              type: branch
+              spec:
+                branch: main
